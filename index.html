@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Pricing plans with a monthly and yearly billing toggle.">
+  <title>Pricing Plans - Anu Dharshini B</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main>
+    <section class="pricing" aria-labelledby="pricing-title">
+      <h1 id="pricing-title">Simple, clear pricing</h1>
+      <p class="intro">Pick a plan that fits your team. Switch to yearly billing and save 20%.</p>
+
+      <div class="toggle" role="group" aria-label="Billing period">
+        <button type="button" id="monthly" class="active" aria-pressed="true">Monthly</button>
+        <button type="button" id="yearly" aria-pressed="false">Yearly <span class="save">Save 20%</span></button>
+      </div>
+
+      <div class="cards">
+        <article class="card">
+          <h2>Starter</h2>
+          <p class="tagline">For individuals getting started</p>
+          <p class="price-row">
+            <span class="currency">&#8377;</span><span class="price" data-monthly="299" data-yearly="2870">299</span>
+            <span class="unit">per month</span>
+          </p>
+          <ul class="features">
+            <li>1 project</li>
+            <li>5 GB storage</li>
+            <li>Basic analytics</li>
+            <li>Email support</li>
+            <li>Community access</li>
+          </ul>
+          <a class="cta" href="#">Get Starter</a>
+        </article>
+
+        <article class="card popular">
+          <span class="ribbon">Popular</span>
+          <h2>Pro</h2>
+          <p class="tagline">For growing creators and freelancers</p>
+          <p class="price-row">
+            <span class="currency">&#8377;</span><span class="price" data-monthly="799" data-yearly="7670">799</span>
+            <span class="unit">per month</span>
+          </p>
+          <ul class="features">
+            <li>10 projects</li>
+            <li>50 GB storage</li>
+            <li>Advanced analytics</li>
+            <li>Priority email support</li>
+            <li>Custom domain</li>
+          </ul>
+          <a class="cta" href="#">Get Pro</a>
+        </article>
+
+        <article class="card">
+          <span class="ribbon best">Best Value</span>
+          <h2>Team</h2>
+          <p class="tagline">For teams that work together</p>
+          <p class="price-row">
+            <span class="currency">&#8377;</span><span class="price" data-monthly="1499" data-yearly="14390">1,499</span>
+            <span class="unit">per month</span>
+          </p>
+          <ul class="features">
+            <li>Unlimited projects</li>
+            <li>500 GB storage</li>
+            <li>Team dashboards</li>
+            <li>24/7 chat support</li>
+            <li>Up to 20 members</li>
+          </ul>
+          <a class="cta" href="#">Get Team</a>
+        </article>
+      </div>
+
+      <p class="note">All prices are sample prices for a practice project.</p>
+    </section>
+  </main>
+</body>
+</html>
